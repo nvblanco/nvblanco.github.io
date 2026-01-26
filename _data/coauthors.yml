@@ -34,6 +34,10 @@
   - firstname: ["Berta", "B", "B."]
     url: https://www.usc.gal/en/department/surgery-and-medical-surgical-specialities/directory/berta-suarez-rodriguez-651426
 
+"sanchez-barco":
+  - firstname: ["Alba", "A", "A."]
+    url: https://www.usc.gal/en/department/surgery-and-medical-surgical-specialities/directory/alba-sanchez-barco-659585
+
 "cootes":
   - firstname: ["Timothy", "Tim", "T.", "T"]
     url: https://personalpages.manchester.ac.uk/staff/timothy.f.cootes/
@@ -53,6 +57,10 @@
 "nunez-garcia":
   - firstname: ["Marta", "M", "M."]
     url: https://citius.gal/team/marta-nunez-garcia/
+
+"vivel-couso":
+  - firstname: ["Ainhoa", "A", "A."]
+    url: https://citius.gal/team/ainhoa-vivel-couso/
 
 "bugarin-diz":
   - firstname: ["Alberto", "A.", "A"]
